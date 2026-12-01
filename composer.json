@@ -1575,6 +1575,7 @@
         "drupal/github_api": "*",
         "drupal/github_connect": "*",
         "drupal/github_deploy": "*",
+        "drupal/github_release_history": "*",
         "drupal/github_sync": "*",
         "drupal/gittip": "*",
         "drupal/glance": "*",
