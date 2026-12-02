@@ -10646,7 +10646,7 @@
         "drupal/tellstick": "1.x-dev|2.0.0-beta1|2.0.0-beta2|2.0.0-beta3",
         "drupal/template_breadcrumb": "1.0.0-beta1|1.0.0-rc1|1.0.0-rc2|1.0.0-rc3",
         "drupal/template_diff": "1.0.0|1.1.0",
-        "drupal/template_entities": "1.0.0-alpha1|1.0.0-alpha2|1.0.0-alpha3|1.0.0-alpha4|1.0.0-alpha6|1.0.0-alpha8|1.0.0-alpha9|1.0.0-alpha10|1.0.0-alpha11|1.0.0-alpha12|1.0.x-dev",
+        "drupal/template_entities": "1.0.0-alpha1|1.0.0-alpha2|1.0.0-alpha3|1.0.0-alpha4|1.0.0-alpha6|1.0.0-alpha8|1.0.0-alpha9|1.0.0-alpha10|1.0.0-alpha11|1.0.0-alpha12",
         "drupal/template_entities_lbl": "1.0.0-beta1|1.0.0-beta2",
         "drupal/template_entities_nlb": "1.0.0-beta1",
         "drupal/template_generator": "1.0.0-alpha1|1.0.0-alpha2|1.x-dev|2.0.0-rc1",
