@@ -621,6 +621,7 @@
         "drupal/commerce_everyday": "*",
         "drupal/commerce_exactor": "*",
         "drupal/commerce_exchanger_hnb": "*",
+        "drupal/commerce_fac": "*",
         "drupal/commerce_file_bundle": "*",
         "drupal/commerce_fix_orders": "*",
         "drupal/commerce_google_tag_manager": "*",
