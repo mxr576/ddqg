@@ -1800,7 +1800,7 @@
         "drupal/combinary": "1.0.0-alpha1|1.0.0-alpha2|1.0.0-alpha3|1.x-dev",
         "drupal/comercio": "1.0.0|1.0.0-beta1",
         "drupal/comgate": "1.0.0-beta1",
-        "drupal/coming_soon": "1.0.0|1.0.0-rc1|1.0.0-rc2|1.1.0|1.x-dev|3.0.0|3.1.0|3.2.0|3.3.0|3.4.0|3.5.0|3.6.0|3.x-dev",
+        "drupal/coming_soon": "1.0.0|1.0.0-rc1|1.0.0-rc2|1.1.0|1.x-dev|3.0.0|3.1.0|3.2.0|3.3.0|3.4.0|3.5.0|3.6.0",
         "drupal/comm100_live_chat": "2.0.0|2.1.0|2.2.0",
         "drupal/comma_separated_string_widget": "1.0.0|1.0.1|1.0.2|1.1.0",
         "drupal/command_bus": "1.0.0|1.1.0|1.x-dev",
