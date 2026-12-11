@@ -2045,7 +2045,6 @@
         "drupal/mailchimp_signup": "*",
         "drupal/maildigest": "*",
         "drupal/mailfix": "*",
-        "drupal/maillog": "*",
         "drupal/maillogger": "*",
         "drupal/mailman": "*",
         "drupal/mailman_groups": "*",
