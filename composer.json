@@ -1365,7 +1365,7 @@
         "drupal/bootstrapblog": "1.0.0|1.x-dev",
         "drupal/bootstrapper": "1.x-dev|2.x-dev|3.x-dev|4.x-dev",
         "drupal/botbattler": "1.x-dev",
-        "drupal/botdetect": "1.0.0-alpha1|1.0.0-alpha2|1.0.x-dev",
+        "drupal/botdetect": "1.0.0-alpha1|1.0.0-alpha2",
         "drupal/bothive": "1.0.0|1.0.0-alpha1|1.0.1|1.0.2|1.0.3",
         "drupal/botlog": "1.0.1|1.0.2|1.0.3|1.0.4|1.0.6",
         "drupal/botscout": "1.0.0|1.1.0|1.x-dev|2.0.0|2.1.0|2.x-dev",
