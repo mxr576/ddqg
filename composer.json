@@ -439,6 +439,8 @@
         "drupal/ccron": "*",
         "drupal/cdn2": "*",
         "drupal/cdn_library": "*",
+        "drupal/cds": "*",
+        "drupal/cds_activecampaign": "*",
         "drupal/cea_clean": "*",
         "drupal/center": "*",
         "drupal/centreon_status": "*",
