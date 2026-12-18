@@ -355,7 +355,6 @@
         "drupal/symfony_mailer_lite": ">=1.0.0,<1.0.6",
         "drupal/symfony_mailer_log": ">=1.2.0,<1.2.7",
         "drupal/tac_lite": ">=1.0.0,<1.6.0",
-        "drupal/tacjs": ">=6.0.0,<6.8.0",
         "drupal/tagify": ">=1.2.0,<1.2.52",
         "drupal/tarte_au_citron": ">=2.0.0,<2.0.5",
         "drupal/tawk_to": ">=3.0.0,<3.0.4",
