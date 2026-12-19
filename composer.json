@@ -307,7 +307,6 @@
         "drupal/redirect_bulk": ">=1.0.0,<1.0.5",
         "drupal/registration_role": ">=2.0.0,<2.0.1",
         "drupal/reset_password_email_otp": ">=1.0.0,<1.0.5",
-        "drupal/responsive_favicons": ">=2.0.0,<2.0.2",
         "drupal/responsive_menu": ">=4.4.0,<4.4.4|>=5.0.0,<5.0.0-alpha2",
         "drupal/rest_api_authentication": ">=3.2.0,<3.2.1",
         "drupal/rest_log": ">=2.3.0,<2.3.2",
