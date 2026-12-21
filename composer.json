@@ -2901,6 +2901,7 @@
         "drupal/semantica": "*",
         "drupal/semanticpagetype": "*",
         "drupal/sentry_io": "*",
+        "drupal/seo_starter": "*",
         "drupal/seodiver": "*",
         "drupal/service_container": "*",
         "drupal/service_injector": "*",
