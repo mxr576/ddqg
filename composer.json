@@ -1105,6 +1105,7 @@
         "drupal/ec_webform": "*",
         "drupal/eca_context": "*",
         "drupal/eca_external_workflows": "*",
+        "drupal/eca_ng": "*",
         "drupal/eca_remote_request": "*",
         "drupal/ecircleapi": "*",
         "drupal/eclipse_code_validator": "*",
