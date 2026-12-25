@@ -1108,6 +1108,7 @@
         "drupal/eca_ng": "*",
         "drupal/eca_remote_request": "*",
         "drupal/ecircleapi": "*",
+        "drupal/eck_status_field": "*",
         "drupal/eclipse_code_validator": "*",
         "drupal/ecommerce": "*",
         "drupal/ecweather": "*",
