@@ -280,7 +280,7 @@
         "drupal/paragraphs_admin": ">=1.0.0,<1.5.0",
         "drupal/paragraphs_edit": ">=3.0.0,<3.0.2",
         "drupal/paragraphs_entity_embed": ">=4.0.0,<4.0.1",
-        "drupal/paragraphs_table": ">=1.0.0,<1.23.0|>=2.0.0,<2.0.5",
+        "drupal/paragraphs_table": ">=2.0.0,<2.0.5",
         "drupal/permissions_by_term": ">=3.1.0,<3.1.41",
         "drupal/persistent_login": ">=1.0.0,<1.8.0|>=2.2.0,<2.2.2",
         "drupal/persistent_visitor_parameters": "2.0.0",
