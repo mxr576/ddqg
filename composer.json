@@ -114,6 +114,7 @@
         "drupal/ai_evals": "*",
         "drupal/ai_field_provenance": "*",
         "drupal/ai_figma_to_drupal": "*",
+        "drupal/ai_governance": "*",
         "drupal/ai_interpolator_ollama": "*",
         "drupal/ai_plus": "*",
         "drupal/ai_privider_tencent_hunyuan": "*",
