@@ -387,7 +387,6 @@
         "drupal/webform": ">=6.3.0,<6.3.2",
         "drupal/webform_rest": ">=4.2.0,<4.2.1",
         "drupal/webform_submissions_delete": ">=1.0.0,<1.2.0",
-        "drupal/webhook_receiver": ">=2.0.0,<2.0.1",
         "drupal/webt": ">=1.0.0,<1.0.4|>=1.0.0,<1.1.0",
         "drupal/wingsuit_companion": ">=2.0.0,<2.0.0-beta8",
         "drupal/wisski": ">=4.0.0,<4.2.0",
